@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🌤️ Weather Dashboard</h1>
+        <p>Your real-time weather companion</p>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name" value="London">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="errorMsg" class="error" style="display:none;"></div>
+    <div id="loading" class="loading" style="display:none;">Loading weather data...</div>
+
+    <div id="weatherContent" style="display:none;">
+
+        <div class="current-weather">
+            <div class="location" id="locationName">-</div>
+            <div class="date" id="currentDate">-</div>
+
+            <div class="current-main">
+                <div class="weather-icon" id="currentIcon">☁️</div>
+                <div>
+                    <div class="temperature" id="temperature">-</div>
+                    <div class="description" id="description">-</div>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">Feels Like<br><span id="feelsLike">-</span></div>
+                <div class="detail-item">Humidity<br><span id="humidity">-</span></div>
+                <div class="detail-item">Wind<br><span id="windSpeed">-</span></div>
+                <div class="detail-item">Pressure<br><span id="pressure">-</span></div>
+            </div>
+        </div>
+
+        <h2>Hourly Forecast</h2>
+        <div id="hourlyForecast" class="hourly-forecast"></div>
+
+        <h2>7-Day Forecast</h2>
+        <div id="dailyForecast" class="daily-forecast"></div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
